@@ -15,7 +15,9 @@ _A simple, lightweight mind mapping application that runs in your terminal_
 ![CI](https://github.com/tanciaku/tmmpr/workflows/CI/badge.svg)
 [![codecov](https://codecov.io/gh/tanciaku/tmmpr/branch/main/graph/badge.svg)](https://codecov.io/gh/tanciaku/tmmpr)
 
-> ⚠️ **Work in Progress** — This project is functional and usable, but actively being improved. Expect rough edges, incomplete features, and ongoing refactoring. Feedback and contributions are welcome!
+> **⚠️ This project is no longer maintained and the repository is archived (Nov 2026).**
+> It still works as-is, but I won't be fixing bugs or adding features.
+> Forks are welcome, so feel free to take it in your own direction.
 
 [Installation](#-installation) • [Usage](#-usage) • [Features](#-features) • [Keybindings](#-keybindings) • [Status & Roadmap](#-project-status--roadmap)
 
